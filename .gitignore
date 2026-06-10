@@ -1,4 +1,60 @@
-node_modules
-dist
-.DS_Store
+# ============================================================
+# Zenith — .gitignore
+# Vite + React frontend  /  FastAPI + Python backend
+# ============================================================
+
+# ----- secrets (NEVER commit these) -----
+.env
+.env.*
+!.env.example         
+
+# ----- Node / frontend -----
+node_modules/
+dist/
+dist-ssr/
+.vite/
 *.local
+.cache/
+
+# ----- Python / backend -----
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+*.egg
+.eggs/
+site-packages/
+*.so
+
+# ----- OS files -----
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ----- Editor / IDE -----
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ----- Logs -----
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+uvicorn*.log
+
+# ----- Coverage / testing -----
+coverage/
+.coverage
+htmlcov/
+.pytest_cache/
+.mypy_cache/
+
+# ----- Misc -----
+*.zip
+*.tar.gz

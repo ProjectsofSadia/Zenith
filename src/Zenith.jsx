@@ -212,9 +212,11 @@ export default function Zenith(){
       <style>{CSS}</style>
       <div className="app">
         <aside className="side">
-          <img src={LOGO} alt="Zenith" style={{height:30,marginLeft:8,marginTop:2}}/>
-          <div className="brandsub">Career Intelligence</div>
-          <nav className="nav">
+<img
+  src="/logo.png"
+  alt="Zenith"
+  style={{ height: 34, width: "auto", display: "block", marginLeft: 8 }}
+/>          <nav className="nav">
             {nav.map(([id,lbl,Icon])=>(
               <button key={id} className={"navitem"+(view===id?" on":"")} onClick={()=>setView(id)}>
                 <Icon size={18} strokeWidth={view===id?2.2:1.8}/>{lbl}
